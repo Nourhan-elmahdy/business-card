@@ -1,0 +1,116 @@
+.painting{
+    width:150px;
+    
+}
+
+body{
+    margin:20px;
+   
+    color: aqua;
+    cursor:crosshair;
+    font-family: cursive;
+}
+
+.card{
+    width:400px;
+    margin-right:auto;
+    margin-left:auto;
+    justify-content: space-around;
+    padding: 20px;
+    display:flex;
+     text-align: center;
+    
+}
+
+
+.brdr{ /*utility class*/
+    border: 1px dotted blue;
+}
+
+
+/*
+.wrapper{
+    display:flex;
+    justify-content:center;
+    
+}
+
+
+
+.logo-img{
+    display: block;
+    width:30% ;
+    margin-left:auto;
+    margin-right: auto;
+    margin-top:30px;
+}
+
+.search{
+    width: 60%;
+    display:block;
+    margin-left:auto;
+    margin-right: auto;
+    height: 24px;
+    padding-top:10px;
+    padding-bottom:10px;
+    padding-right:30px;
+    padding-left:30px;
+    border: 1px solid #dfele5;
+    border-radius:24px;
+    margin-top:20px
+}
+
+
+.btn{
+    margin-right: 10px;
+    margin-left:10px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-right:20px;
+    padding-left: 20px;
+    margin-top:40px;
+    background: #dfele5;
+    font-size:15px;
+    font-weight:bold;
+    border-radius: 6px;
+    border: 0px solid;
+    
+}
+
+button{
+    color:blue;
+    background: white;
+    border: 1px solid purple;
+    border-radius: 20px;
+    padding-top:8px;
+    padding-bottom:8px;
+    padding-right:16px;
+    padding-left:16px;
+    font-weight:bold;
+
+}*/
+/*.photo{
+    width:80%;
+    display:block;
+}
+
+.red{
+    background:red;
+    height:100px;
+}
+
+.white{
+    background:white;
+    height:100px;
+}
+
+.black{
+    background:black;
+    height:100px;
+}
+.logo-img{
+    width:150px;
+    margin-left: 40%;
+        margin-top:10px;
+    
+}*/
